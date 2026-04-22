@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  background: url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b') no-repeat center center fixed;
+  background-size: cover;
+  color: #f5e6c8;
+}
+
+.banner {
+  text-align: center;
+  padding: 40px;
+  background: rgba(0,0,0,0.7);
+  border-bottom: 3px solid #b08d57;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: rgba(0,0,0,0.6);
+  padding: 10px;
+}
+
+nav a {
+  color: #f5e6c8;
+  text-decoration: none;
+}
+
+.card {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  background: rgba(0,0,0,0.7);
+  border: 1px solid #b08d57;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: #b08d57;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+input {
+  padding: 8px;
+  width: 80%;
+}
+
+.mod-item {
+  border: 1px solid #b08d57;
+  margin: 10px 0;
+  padding: 10px;
+}

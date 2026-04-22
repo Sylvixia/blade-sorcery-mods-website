@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blade & Sorcery Mod Vault</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="banner">
+  <h1>⚔ Mod Vault ⚔</h1>
+  <p>Restricted Medieval Archive</p>
+</header>
+
+<nav>
+  <a href="#vault">Vault</a>
+  <a href="#upload">Upload</a>
+</nav>
+
+<section class="card">
+  <h2>Welcome to the Mod Vault</h2>
+  <p>
+    This is a restricted archive for Blade & Sorcery mods.
+  </p>
+
+  <ul>
+    <li>🔐 Enter the correct password to unlock the vault</li>
+    <li>📦 Upload .zip mod files to store them</li>
+    <li>💾 Mods are saved in your browser (they persist after refresh)</li>
+    <li>⬇ Download mods anytime from your vault</li>
+  </ul>
+
+  <h3>🧩 Access Riddle</h3>
+  <p>
+    “I guard the gate without a key,<br>
+    Speak the phrase to enter me.<br>
+    Strange words unlock the door you see…”
+  </p>
+</section>
+
+<section id="loginBox" class="card">
+  <h2>Enter Gate Password</h2>
+  <input type="password" id="password" placeholder="Enter admin password">
+  <button onclick="checkPassword()">Enter</button>
+  <p id="loginMsg"></p>
+</section>
+
+<section id="upload" class="card hidden">
+  <h2>Upload Mod (.zip)</h2>
+  <input type="file" id="fileInput" accept=".zip">
+  <button onclick="uploadMod()">Upload</button>
+</section>
+
+<section id="vault" class="card hidden">
+  <h2>Stored Mods</h2>
+  <div id="modList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
